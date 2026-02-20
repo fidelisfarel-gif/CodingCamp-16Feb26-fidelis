@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Todo List</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="bg-gradient-to-b from-slate-900 to-slate-800 min-h-screen flex items-center justify-center text-white">
+    <main class="w-full max-w-4xl bg-slate-700 rounded-2xl p-8 shadow-2xl">
+      <!-- Header -->
+      <header class="text-center mb-6">
+        <h1 class="text-4xl font-bold text-slate-200">Todo List</h1>
+      </header>
+
+      <!-- Input Section -->
+      <section class="mb-6">
+        <div class="flex gap-4 flex-wrap">
+          <input id="taskInput" type="text" placeholder="Add a todo . . ." class="flex-1 p-3 rounded-lg bg-slate-900 border border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+
+          <input id="dateInput" type="date" class="p-3 rounded-lg bg-slate-900 border border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+
+          <button id="addBtn" class="bg-indigo-500 hover:bg-indigo-600 px-5 py-3 rounded-lg text-xl font-bold">+</button>
+        </div>
+      </section>
+
+      <!-- Buttons Section -->
+      <section class="flex justify-between mb-4 flex-wrap gap-3">
+        <button id="filterBtn" class="bg-slate-800 hover:bg-slate-900 px-4 py-2 rounded-lg">FILTER</button>
+
+        <button id="deleteAllBtn" class="bg-indigo-500 hover:bg-indigo-600 px-4 py-2 rounded-lg">DELETE ALL</button>
+      </section>
+
+      <!-- Table Section -->
+      <section>
+        <table class="w-full text-left bg-slate-900 rounded-lg overflow-hidden">
+          <thead class="bg-slate-800">
+            <tr>
+              <th class="p-3">TASK</th>
+              <th class="p-3">DUE DATE</th>
+              <th class="p-3">STATUS</th>
+              <th class="p-3">ACTIONS</th>
+            </tr>
+          </thead>
+
+          <tbody id="taskTable">
+            <tr>
+              <td colspan="4" class="text-center p-6 text-slate-400">No task found</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
